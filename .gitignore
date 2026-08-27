@@ -1,0 +1,10 @@
+build/
+bin/
+target/
+*.class
+*.jar
+.classpath
+.project
+.idea/
+.settings/
+nbproject/
